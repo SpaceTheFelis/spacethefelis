@@ -1,1 +1,1 @@
-![Punchout Cat](images/punchout-cat.gif)
+![Punchout Cat](punchout-cat.gif)
